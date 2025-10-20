@@ -1,7 +1,7 @@
 package com.modderg.tameablebeasts.server.entity;
 
 import com.modderg.tameablebeasts.registry.TBTagRegistry;
-import com.modderg.tameablebeasts.server.ModCommonConfigs;
+import com.modderg.tameablebeasts.server.config.TBMobConfigs;
 import com.modderg.tameablebeasts.registry.TBPOITypesRegistry;
 import com.modderg.tameablebeasts.registry.TBEntityRegistry;
 import com.modderg.tameablebeasts.server.entity.abstracts.FlyingTBAnimal;
@@ -70,13 +70,13 @@ public class ShinyBeetleEntity extends FlyingTBAnimal {
 
         double maxHealth = 10D;
         if (this.isTame())
-            maxHealth = 20D;
+            maxHealth += TBMobConfigs.GROUND_BEETLE.extraTameHP();
 
         this.getAttribute(Attributes.MAX_HEALTH).setBaseValue(maxHealth);
     }
 
     public static boolean checkFlyingBeetleSpawnRules(EntityType<ShinyBeetleEntity> p_218242_, LevelAccessor p_218243_, MobSpawnType p_218244_, BlockPos p_218245_, RandomSource p_218246_) {
-        return ModCommonConfigs.CAN_SPAWN_FLYING_BEETLE.get();
+        return TBMobConfigs.SHINY_BEETLE.canSpawnConfig();
     }
 
     @Override

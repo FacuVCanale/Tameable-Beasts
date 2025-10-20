@@ -2,7 +2,7 @@ package com.modderg.tameablebeasts.server.events;
 
 import com.modderg.tameablebeasts.TameableBeasts;
 import com.modderg.tameablebeasts.registry.*;
-import com.modderg.tameablebeasts.server.ModCommonConfigs;
+import com.modderg.tameablebeasts.server.config.ModCommonConfigs;
 import com.modderg.tameablebeasts.server.entity.BeetleDrone;
 import com.modderg.tameablebeasts.server.entity.ShinyBeetleEntity;
 import com.modderg.tameablebeasts.server.entity.FurGolemEntity;

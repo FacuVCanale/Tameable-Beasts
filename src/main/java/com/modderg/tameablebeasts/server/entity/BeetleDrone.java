@@ -113,6 +113,7 @@ public class BeetleDrone extends Animal implements GeoEntity {
     public AgeableMob getBreedOffspring(@NotNull ServerLevel p_146743_, @NotNull AgeableMob p_146744_) {return null;}
 
     public static final RawAnimation FLY = RawAnimation.begin().thenLoop("fly");
+
     @Override
     public void registerControllers(AnimatableManager.ControllerRegistrar controllerRegistrar) {
         controllerRegistrar.add(new AnimationController<>(this,"movement", 5, state -> state.setAndContinue(FLY)));

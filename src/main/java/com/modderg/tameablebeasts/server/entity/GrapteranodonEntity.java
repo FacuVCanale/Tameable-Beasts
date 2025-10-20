@@ -7,7 +7,7 @@ import com.modderg.tameablebeasts.client.gui.TBMenu;
 import com.modderg.tameablebeasts.client.gui.TBMenuJustSaddle;
 import com.modderg.tameablebeasts.registry.TBSoundRegistry;
 import com.modderg.tameablebeasts.registry.TBTagRegistry;
-import com.modderg.tameablebeasts.server.ModCommonConfigs;
+import com.modderg.tameablebeasts.server.config.TBMobConfigs;
 import com.modderg.tameablebeasts.registry.TBPOITypesRegistry;
 import com.modderg.tameablebeasts.server.entity.abstracts.FlyingRideableTBAnimal;
 import com.modderg.tameablebeasts.server.entity.goals.*;
@@ -49,7 +49,7 @@ import software.bernie.geckolib.util.ClientUtils;
 import java.util.List;
 
 import static com.modderg.tameablebeasts.client.entity.TBAnimControllers.flyGliderController;
-import static com.modderg.tameablebeasts.server.ModCommonConfigs.GRAPTERA_SPAWN_HEIGHT;
+import static com.modderg.tameablebeasts.server.config.ModCommonConfigs.GRAPTERA_SPAWN_HEIGHT;
 
 public class GrapteranodonEntity extends FlyingRideableTBAnimal implements CustomJumpMeter {
 
@@ -78,13 +78,13 @@ public class GrapteranodonEntity extends FlyingRideableTBAnimal implements Custo
     public void updateAttributes(){
         double maxHealth = 25D;
         if (this.isTame())
-            maxHealth = 45D;
+            maxHealth += TBMobConfigs.GRAPTERA.extraTameHP();
 
         this.getAttribute(Attributes.MAX_HEALTH).setBaseValue(maxHealth);
     }
 
     public static boolean checkGrapteraSpawnRules(EntityType<GrapteranodonEntity> p_218242_, LevelAccessor p_218243_, MobSpawnType p_218244_, BlockPos pos, RandomSource p_218246_) {
-        return checkAnimalSpawnRules(p_218242_,p_218243_,p_218244_,pos,p_218246_) &&  ModCommonConfigs.CAN_SPAWN_GRAPTERA.get() && pos.getY() > GRAPTERA_SPAWN_HEIGHT.get();
+        return checkAnimalSpawnRules(p_218242_,p_218243_,p_218244_,pos,p_218246_) && TBMobConfigs.GRAPTERA.canSpawnConfig() && pos.getY() > GRAPTERA_SPAWN_HEIGHT.get();
     }
 
     protected void registerGoals() {

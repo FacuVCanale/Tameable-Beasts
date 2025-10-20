@@ -1,6 +1,6 @@
 package com.modderg.tameablebeasts.server.entity;
 
-import com.modderg.tameablebeasts.server.ModCommonConfigs;
+import com.modderg.tameablebeasts.server.config.TBMobConfigs;
 import com.modderg.tameablebeasts.server.entity.goals.*;
 import com.modderg.tameablebeasts.server.entity.abstracts.TBAnimal;
 import com.modderg.tameablebeasts.registry.TBItemRegistry;
@@ -67,8 +67,7 @@ public class RacoonEntity extends TBAnimal implements GeoEntity {
         double movSpeed = 0.3D;
 
         if (this.isTame())
-            maxHealth = 35.0D;
-
+            maxHealth += TBMobConfigs.RACOON.extraTameHP();
 
         if(isBellyFull())
             movSpeed = 0.2D;
@@ -78,7 +77,7 @@ public class RacoonEntity extends TBAnimal implements GeoEntity {
     }
 
     public static boolean checkRacoonSpawnRules(EntityType<RacoonEntity> p_218242_, LevelAccessor p_218243_, MobSpawnType p_218244_, BlockPos p_218245_, RandomSource p_218246_) {
-        return checkAnimalSpawnRules(p_218242_,p_218243_,p_218244_,p_218245_,p_218246_) && ModCommonConfigs.CAN_SPAWN_RACOON.get();
+        return checkAnimalSpawnRules(p_218242_,p_218243_,p_218244_,p_218245_,p_218246_) && TBMobConfigs.RACOON.canSpawnConfig();
     }
 
     @Override

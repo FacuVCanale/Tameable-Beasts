@@ -84,17 +84,19 @@ minecraft {
 dependencies {
     minecraft 'net.minecraftforge:forge:1.20.1-47.4.0'
 
-    implementation fg.deobf('software.bernie.geckolib:geckolib-forge-1.20.1:4.7')
-
     annotationProcessor 'org.spongepowered:mixin:0.8.5:processor'
 
-    implementation fg.deobf("curse.maven:Xaeros-263420:4812568")
+    implementation fg.deobf('software.bernie.geckolib:geckolib-forge-1.20.1:4.7')
 
-    implementation fg.deobf("curse.maven:tooltip-overhaul-1327508:6901140")
+    implementation fg.deobf("curse.maven:Xaeros-263420:4812568")
 
     implementation fg.deobf("curse.maven:jei-238222:6075247")
 
     implementation 'com.eliotlash.mclib:mclib:20'
+
+    runtimeOnly fg.deobf("curse.maven:tooltip-overhaul-1327508:6901140")
+    runtimeOnly fg.deobf("curse.maven:jade-324717:6855440")
+    runtimeOnly fg.deobf("curse.maven:configured-457570:5180900")
 }
 
 repositories {

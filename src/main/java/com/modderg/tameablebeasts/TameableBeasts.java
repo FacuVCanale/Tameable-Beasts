@@ -7,7 +7,7 @@ import com.modderg.tameablebeasts.server.entity.*;
 import com.modderg.tameablebeasts.server.item.TBCreativeTab;
 import com.modderg.tameablebeasts.registry.TBSoundRegistry;
 import com.modderg.tameablebeasts.client.ModClientConfigs;
-import com.modderg.tameablebeasts.server.ModCommonConfigs;
+import com.modderg.tameablebeasts.server.config.ModCommonConfigs;
 import com.modderg.tameablebeasts.client.particles.TameableParticles;
 import net.minecraft.world.entity.SpawnPlacements;
 import net.minecraft.world.entity.animal.Animal;

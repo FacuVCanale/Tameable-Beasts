@@ -3,7 +3,7 @@ package com.modderg.tameablebeasts.server.entity;
 import com.modderg.tameablebeasts.client.gui.TBItemStackHandler;
 import com.modderg.tameablebeasts.client.gui.TBMenu;
 import com.modderg.tameablebeasts.client.gui.TBMenuJustSaddle;
-import com.modderg.tameablebeasts.server.ModCommonConfigs;
+import com.modderg.tameablebeasts.server.config.TBMobConfigs;
 import com.modderg.tameablebeasts.server.entity.abstracts.RideableTBAnimal;
 
 import com.modderg.tameablebeasts.server.entity.goals.*;
@@ -58,7 +58,7 @@ public class CrestedGeckoEntity extends RideableTBAnimal {
     public void updateAttributes(){
         double maxHealth = 25D;
         if (this.isTame())
-            maxHealth = 35D;
+            maxHealth += TBMobConfigs.CRESTED_GECKO.extraTameHP();
 
         this.getAttribute(Attributes.MAX_HEALTH).setBaseValue(maxHealth);
     }
@@ -94,7 +94,7 @@ public class CrestedGeckoEntity extends RideableTBAnimal {
     }
 
     public static boolean checkCrestedGeckoSpawnRules(EntityType<CrestedGeckoEntity> p_218242_, LevelAccessor p_218243_, MobSpawnType p_218244_, BlockPos p_218245_, RandomSource p_218246_) {
-        return checkAnimalSpawnRules(p_218242_,p_218243_,p_218244_,p_218245_,p_218246_) && ModCommonConfigs.CAN_SPAWN_CRESTED_GECKO.get();
+        return checkAnimalSpawnRules(p_218242_,p_218243_,p_218244_,p_218245_,p_218246_) && TBMobConfigs.CRESTED_GECKO.canSpawnConfig();
     }
 
     @Override

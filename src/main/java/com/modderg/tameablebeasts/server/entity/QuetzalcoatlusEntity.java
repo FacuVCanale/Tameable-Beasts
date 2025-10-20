@@ -5,7 +5,7 @@ import com.modderg.tameablebeasts.client.entity.CustomJumpMeter;
 import com.modderg.tameablebeasts.client.gui.TBItemStackHandler;
 import com.modderg.tameablebeasts.client.gui.TBMenu;
 import com.modderg.tameablebeasts.client.gui.TBMenuQuetzal;
-import com.modderg.tameablebeasts.server.ModCommonConfigs;
+import com.modderg.tameablebeasts.server.config.TBMobConfigs;
 import com.modderg.tameablebeasts.registry.TBPOITypesRegistry;
 import com.modderg.tameablebeasts.server.entity.abstracts.FlyingRideableTBAnimal;
 
@@ -47,7 +47,7 @@ import software.bernie.geckolib.core.object.PlayState;
 import software.bernie.geckolib.util.ClientUtils;
 
 import static com.modderg.tameablebeasts.client.entity.TBAnimControllers.flyGliderController;
-import static com.modderg.tameablebeasts.server.ModCommonConfigs.QUETZAL_SPAWN_HEIGHT;
+import static com.modderg.tameablebeasts.server.config.ModCommonConfigs.QUETZAL_SPAWN_HEIGHT;
 
 public class QuetzalcoatlusEntity extends FlyingRideableTBAnimal implements CustomJumpMeter {
 
@@ -76,13 +76,15 @@ public class QuetzalcoatlusEntity extends FlyingRideableTBAnimal implements Cust
 
         double maxHealth = 40D;
         if (this.isTame())
-            maxHealth = 70D;
+            maxHealth += TBMobConfigs.QUETZAL.extraTameHP();
 
         this.getAttribute(Attributes.MAX_HEALTH).setBaseValue(maxHealth);
     }
 
     public static boolean checkQuetzalSpawnRules(EntityType<QuetzalcoatlusEntity> p_218242_, LevelAccessor p_218243_, MobSpawnType p_218244_, BlockPos pos, RandomSource p_218246_) {
-        return checkAnimalSpawnRules(p_218242_,p_218243_,p_218244_,pos,p_218246_) && ModCommonConfigs.CAN_SPAWN_QUETZAL.get() && pos.getY() > QUETZAL_SPAWN_HEIGHT.get();
+        return checkAnimalSpawnRules(p_218242_,p_218243_,p_218244_,pos,p_218246_)
+                && TBMobConfigs.QUETZAL.canSpawnConfig()
+                && pos.getY() > QUETZAL_SPAWN_HEIGHT.get();
     }
 
     @Override

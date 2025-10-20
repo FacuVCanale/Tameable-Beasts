@@ -3,7 +3,7 @@ package com.modderg.tameablebeasts.server.entity;
 import com.modderg.tameablebeasts.client.gui.TBItemStackHandler;
 import com.modderg.tameablebeasts.client.gui.TBMenu;
 import com.modderg.tameablebeasts.client.gui.TBMenuJustSaddle;
-import com.modderg.tameablebeasts.server.ModCommonConfigs;
+import com.modderg.tameablebeasts.server.config.TBMobConfigs;
 import com.modderg.tameablebeasts.registry.TBBlockRegistry;
 import com.modderg.tameablebeasts.registry.TBPOITypesRegistry;
 import com.modderg.tameablebeasts.server.entity.abstracts.RideableTBAnimal;
@@ -59,9 +59,11 @@ public class RolyPolyEntity extends RideableTBAnimal {
         if (this.isRunning())
             movSpeed = 0.3D;
 
+        double maxHealth = 20D;
         if(this.isTame())
-            this.getAttribute(Attributes.MAX_HEALTH).setBaseValue(40D);
+            maxHealth += TBMobConfigs.ROLY_POLY.extraTameHP();
 
+        this.getAttribute(Attributes.MAX_HEALTH).setBaseValue(maxHealth);
         this.getAttribute(Attributes.MOVEMENT_SPEED).setBaseValue(movSpeed);
     }
 
@@ -77,7 +79,7 @@ public class RolyPolyEntity extends RideableTBAnimal {
     }
 
     public static boolean checkRolyPolySpawnRules(EntityType<RolyPolyEntity> p_218242_, LevelAccessor p_218243_, MobSpawnType p_218244_, BlockPos p_218245_, RandomSource p_218246_) {
-        return checkAnimalSpawnRules(p_218242_,p_218243_,p_218244_,p_218245_,p_218246_) && ModCommonConfigs.CAN_SPAWN_ROLY_POLY.get();
+        return checkAnimalSpawnRules(p_218242_,p_218243_,p_218244_,p_218245_,p_218246_) && TBMobConfigs.ROLY_POLY.canSpawnConfig();
     }
 
     @Override

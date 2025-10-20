@@ -55,8 +55,8 @@ public class FlyingTBAnimal extends TBAnimal {
         flyingMoveControl = new FlyingMoveControl(this, 20, false);
         TBFlyingPathNavigation = new TBFlyingPathNavigation(this, this.level()).canFloat(true);
 
-        this.setPathfindingMalus(BlockPathTypes.WATER, -8f);
-        this.setPathfindingMalus(BlockPathTypes.LAVA, -8f);
+        this.setPathfindingMalus(BlockPathTypes.WATER, -1f);
+        this.setPathfindingMalus(BlockPathTypes.LAVA, -1f);
     }
 
     public boolean isServerFlying() {return serverFlying;}

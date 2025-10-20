@@ -5,7 +5,8 @@ import com.modderg.tameablebeasts.client.entity.CustomJumpMeter;
 import com.modderg.tameablebeasts.client.gui.TBItemStackHandler;
 import com.modderg.tameablebeasts.client.gui.TBMenu;
 import com.modderg.tameablebeasts.client.gui.TBMenuJustSaddle;
-import com.modderg.tameablebeasts.server.ModCommonConfigs;
+import com.modderg.tameablebeasts.server.config.TBMobConfigs;
+import com.modderg.tameablebeasts.server.config.ModCommonConfigs;
 import com.modderg.tameablebeasts.registry.TBPOITypesRegistry;
 import com.modderg.tameablebeasts.server.entity.abstracts.FlyingRideableTBAnimal;
 import com.modderg.tameablebeasts.server.entity.goals.*;
@@ -70,8 +71,9 @@ public class ArgentavisEntity extends FlyingRideableTBAnimal implements CustomJu
     @Override
     public void updateAttributes(){
         double maxHealth = 35D;
+
         if (this.isTame())
-            maxHealth = 50D;
+            maxHealth += TBMobConfigs.ARGENTAVIS.extraTameHP();
 
         this.getAttribute(Attributes.MAX_HEALTH).setBaseValue(maxHealth);
     }
@@ -95,7 +97,7 @@ public class ArgentavisEntity extends FlyingRideableTBAnimal implements CustomJu
 
     public static boolean checkArgentavisSpawnRules(EntityType<ArgentavisEntity> p_218242_, LevelAccessor p_218243_, MobSpawnType p_218244_, BlockPos blockpos, RandomSource p_218246_) {
         return checkAnimalSpawnRules(p_218242_,p_218243_,p_218244_,blockpos,p_218246_) &&
-                ModCommonConfigs.CAN_SPAWN_ARGENTAVIS.get() && blockpos.getY() >= ModCommonConfigs.ARGENTAVIS_SPAWN_HEIGHT.get() ;
+                TBMobConfigs.ARGENTAVIS.canSpawnConfig() && blockpos.getY() >= ModCommonConfigs.ARGENTAVIS_SPAWN_HEIGHT.get() ;
     }
 
     protected void registerGoals() {

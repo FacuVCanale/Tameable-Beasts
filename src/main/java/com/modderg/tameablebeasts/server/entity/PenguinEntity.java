@@ -4,7 +4,7 @@ import com.modderg.tameablebeasts.client.gui.TBItemStackHandler;
 import com.modderg.tameablebeasts.client.gui.TBMenu;
 import com.modderg.tameablebeasts.client.gui.TBMenuPenguin;
 import com.modderg.tameablebeasts.registry.TBTagRegistry;
-import com.modderg.tameablebeasts.server.ModCommonConfigs;
+import com.modderg.tameablebeasts.server.config.TBMobConfigs;
 import com.modderg.tameablebeasts.registry.TBPOITypesRegistry;
 import com.modderg.tameablebeasts.server.entity.abstracts.RideableTBAnimal;
 
@@ -95,7 +95,7 @@ public class PenguinEntity extends RideableTBAnimal implements GeoEntity, TBSemi
             movSpeed = 2.5D;
 
         if (this.isTame()) {
-            maxHealth = 35D;
+            maxHealth += TBMobConfigs.PENGUIN.extraTameHP();
 
             attackDamage = 5.0D + 5.0D * this.hasSword();
 
@@ -168,7 +168,7 @@ public class PenguinEntity extends RideableTBAnimal implements GeoEntity, TBSemi
     public static boolean checkPenguinSpawnRules(EntityType<PenguinEntity> p_218242_, LevelAccessor p_218243_, MobSpawnType p_218244_, BlockPos p_218245_, RandomSource p_218246_) {
         return isPenguinSpawneableBlock(p_218243_.getBlockState(p_218245_.below()))
                 && isBrightEnoughToSpawn(p_218243_, p_218245_)
-                && ModCommonConfigs.CAN_SPAWN_PENGUIN.get();
+                && TBMobConfigs.PENGUIN.canSpawnConfig();
     }
 
     @Override

@@ -57,6 +57,7 @@ import software.bernie.geckolib.util.GeckoLibUtil;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Objects;
 import java.util.stream.IntStream;
 
 import static com.modderg.tameablebeasts.constants.TBConstants.*;
@@ -66,11 +67,8 @@ public class TBAnimal extends TamableAnimal implements GeoEntity, HasCustomInven
     private final AnimatableInstanceCache cache = GeckoLibUtil.createInstanceCache(this);
 
     private static final EntityDataAccessor<Integer> TEXTURE_ID = SynchedEntityData.defineId(TBAnimal.class, EntityDataSerializers.INT);
-
     private static final EntityDataAccessor<Boolean> WANDERING = SynchedEntityData.defineId(TBAnimal.class, EntityDataSerializers.BOOLEAN);
-
     protected static final EntityDataAccessor<Integer> HAPPINESS = SynchedEntityData.defineId(TBAnimal.class, EntityDataSerializers.INT);
-
     protected static final EntityDataAccessor<Boolean> GOALS_WANT_RUNNING = SynchedEntityData.defineId(TBAnimal.class, EntityDataSerializers.BOOLEAN);
 
     protected ItemStackHandler inventory = new TBItemStackHandler(this, 0);
@@ -311,7 +309,8 @@ public class TBAnimal extends TamableAnimal implements GeoEntity, HasCustomInven
     public void die(@NotNull DamageSource p_21809_) {
         if (this.isTame())
             IntStream.range(0,this.inventory.getSlots()).forEach(i -> {
-                ItemStack stack = this.inventory.getStackInSlot(i);
+                int amount = this.inventory.getStackInSlot(i).getCount();
+                ItemStack stack = this.inventory.extractItem(i, amount, false);
                 if (!stack.isEmpty())
                     this.spawnAtLocation(stack);
             });
@@ -400,16 +399,17 @@ public class TBAnimal extends TamableAnimal implements GeoEntity, HasCustomInven
                     return InteractionResult.sidedSuccess(client);
                 }
         }
-        if(!this.isInSittingPose())
+
+        if(!this.level().isClientSide() && !this.isInSittingPose())
             handleInteract();
 
         return super.mobInteract(player, hand);
     }
 
     public void handleInteract(){
-        if((this instanceof FlyingTBAnimal flyAnimal && !flyAnimal.isServerFlying())){
+        if((this instanceof FlyingTBAnimal flyAnimal && !flyAnimal.isServerFlying()))
             triggerAnim("movement", "interact");
-        }
+
         this.stillDuringInteractAnim = 20;
     }
 
@@ -548,7 +548,7 @@ public class TBAnimal extends TamableAnimal implements GeoEntity, HasCustomInven
             return super.getName();
 
         if (hasCustomName())
-            return this.getCustomName();
+            return Objects.requireNonNull(this.getCustomName());
 
         ResourceLocation key = ForgeRegistries.ENTITY_TYPES.getKey(this.getType());
         String base = "entity." + key.getNamespace() + "." + key.getPath();

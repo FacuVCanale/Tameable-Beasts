@@ -1,7 +1,8 @@
 package com.modderg.tameablebeasts.server.entity;
 
 import com.modderg.tameablebeasts.registry.*;
-import com.modderg.tameablebeasts.server.ModCommonConfigs;
+import com.modderg.tameablebeasts.server.config.TBMobConfigs;
+import com.modderg.tameablebeasts.server.config.ModCommonConfigs;
 import com.modderg.tameablebeasts.server.entity.abstracts.TBAnimal;
 import com.modderg.tameablebeasts.server.entity.goals.TBFollowOwnerGoal;
 import com.modderg.tameablebeasts.server.entity.goals.IncludesSitingRidingMeleeAttackGoal;
@@ -152,7 +153,7 @@ public class GroundBeetleEntity extends TBAnimal implements GeoEntity, NeutralMo
     public boolean isMetallic() {return this.getConsumedIron() > ModCommonConfigs.MIN_IRON_TRANSFORMS_GROUND_BEETLE.get();}
 
     public static boolean checkGroundBeetleSpawnRules(EntityType<GroundBeetleEntity> p_218242_, LevelAccessor p_218243_, MobSpawnType p_218244_, BlockPos p_218245_, RandomSource p_218246_) {
-        return ModCommonConfigs.CAN_SPAWN_GROUND_BEETLE.get();
+        return TBMobConfigs.GROUND_BEETLE.canSpawnConfig();
     }
 
     @Override
@@ -235,12 +236,12 @@ public class GroundBeetleEntity extends TBAnimal implements GeoEntity, NeutralMo
             movSpeed = 0.1D;
 
         if (this.isTame())
-            maxHealth = 30D;
+            maxHealth += TBMobConfigs.GROUND_BEETLE.extraTameHP();
 
         if (this.isMetallic()){
             armor = 30D;
             knockResist = 0.8D;
-            maxHealth = 60D;
+            maxHealth += TBMobConfigs.METAL_GROUND_BEETLE.extraTameHP();
         }
 
         this.getAttribute(Attributes.MOVEMENT_SPEED).setBaseValue(movSpeed);

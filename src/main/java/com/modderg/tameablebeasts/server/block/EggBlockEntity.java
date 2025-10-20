@@ -3,11 +3,9 @@ package com.modderg.tameablebeasts.server.block;
 import com.modderg.tameablebeasts.registry.TBBlockEntityRegistry;
 import com.modderg.tameablebeasts.server.entity.abstracts.TBAnimal;
 import net.minecraft.core.BlockPos;
-import net.minecraft.core.Direction;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.network.Connection;
 import net.minecraft.network.protocol.game.ClientboundBlockEntityDataPacket;
-import net.minecraft.sounds.SoundEvent;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.level.Level;
@@ -21,12 +19,11 @@ import software.bernie.geckolib.core.animatable.instance.AnimatableInstanceCache
 import software.bernie.geckolib.core.animatable.instance.SingletonAnimatableInstanceCache;
 import software.bernie.geckolib.core.animation.AnimatableManager;
 
-import java.util.Arrays;
 import java.util.Objects;
 import java.util.UUID;
 
-import static com.modderg.tameablebeasts.server.ModCommonConfigs.GO_BAD_TIMER;
-import static com.modderg.tameablebeasts.server.ModCommonConfigs.HATCH_TIMER;
+import static com.modderg.tameablebeasts.server.config.ModCommonConfigs.GO_BAD_TIMER;
+import static com.modderg.tameablebeasts.server.config.ModCommonConfigs.HATCH_TIMER;
 
 public class EggBlockEntity<T extends TBAnimal> extends BlockEntity implements GeoBlockEntity {
 
