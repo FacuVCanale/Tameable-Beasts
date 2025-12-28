@@ -1,0 +1,274 @@
+{
+  "block.tameablebeasts.scarecrow_block" : "Espantalho",
+  "block.tameablebeasts.racoon_fur_block" : "Bloco de Pelo de Guaxinim",
+  "block.tameablebeasts.asphalted_dirt" : "Bloco de Terra Asfaltado",
+
+
+  "entity.tameablebeasts.tameable_racoon.cold" : "Cão-Guaxinim",
+  "entity.tameablebeasts.tameable_racoon.temperate" : "Guaxinim",
+  "entity.tameablebeasts.tameable_racoon.warm" : "Guaxinim-Quati",
+
+  "entity.tameablebeasts.tameable_penguin.cold" : "Pinguim Imperador",
+  "entity.tameablebeasts.tameable_penguin.temperate" : "Pinguim Azul",
+  "entity.tameablebeasts.tameable_penguin.warm" : "Pinguim Africano",
+
+  "entity.tameablebeasts.tameable_chikote.cold" : "Dodô Lanoso",
+  "entity.tameablebeasts.tameable_chikote.temperate" : "Dodô",
+  "entity.tameablebeasts.tameable_chikote.awrm" : "Dodô Corredor",
+
+  "entity.tameablebeasts.giant_roly_poly.cold" : "Isópode Gigante (T. Pusillus)",
+  "entity.tameablebeasts.giant_roly_poly.temperate" : "Isópode",
+  "entity.tameablebeasts.giant_roly_poly.warm" : "Isópode (Patinho)",
+
+  "entity.tameablebeasts.tameable_beetle.cold" : "Besouro Brilhante (Marginellus)",
+  "entity.tameablebeasts.tameable_beetle.temperate" : "Besouro Brilhante Negro",
+  "entity.tameablebeasts.tameable_beetle.warm" : "Besouro Brilhante Plainador",
+
+  "entity.tameablebeasts.quetzalcoatlus.cold" : "Quetzalcoatlo Frio",
+  "entity.tameablebeasts.quetzalcoatlus.temperate" : "Quetzalcoatlo",
+  "entity.tameablebeasts.quetzalcoatlus.warm" : "Quetzalcoatlo Quente",
+
+  "entity.tameablebeasts.ground_beetle.cold" : "Besouro (Asbolus)",
+  "entity.tameablebeasts.ground_beetle.temperate" : "Besouro-Veado",
+  "entity.tameablebeasts.ground_beetle.warm" : "Besouro-Veado Vermelho",
+
+  "entity.tameablebeasts.giant_grasshopper.cold" : "Gafanhoto (Aeropedellus)",
+  "entity.tameablebeasts.giant_grasshopper.temperate" : "Gafanhoto (Pseudochorthippus)",
+  "entity.tameablebeasts.giant_grasshopper.warm" : "Gafanhoto (Romalea)",
+
+  "entity.tameablebeasts.graptera.cold" : "Ptegaranodonte Azul",
+  "entity.tameablebeasts.graptera.temperate" : "Ptegaranodonte",
+  "entity.tameablebeasts.graptera.warm" : "Ptegaranodonte Negro",
+
+  "entity.tameablebeasts.argentavis.cold" : "Argentavis Azul",
+  "entity.tameablebeasts.argentavis.temperate" : "Argentavis",
+  "entity.tameablebeasts.argentavis.warm" : "Argentavis Negro",
+
+  "entity.tameablebeasts.crested_gecko.cold" : "Lagarto Pálido",
+  "entity.tameablebeasts.crested_gecko.temperate" : "Lagarto",
+  "entity.tameablebeasts.crested_gecko.warm" : "Lagarto Marrom",
+
+  "entity.tameablebeasts.scarecrow_allay" : "Allay Espantalho",
+
+  "entity.tameablebeasts.beetle_drone" : "Drone de Besouro",
+
+
+  "block.tameablebeasts.quetzalcoatlus_egg" : "Ovo de Quetzal",
+  "block.tameablebeasts.chikote_egg" : "Ovo de Dodô",
+  "block.tameablebeasts.roly_poly_egg" : "Ovo de Isópode",
+  "block.tameablebeasts.beetle_egg" : "Larva de Besouro Brilhante",
+  "block.tameablebeasts.ground_beetle_egg" : "Larva de Besouro",
+  "block.tameablebeasts.grasshopper_egg" : "Ovo de Gafanhoto",
+  "block.tameablebeasts.penguin_egg" : "Ovo de Pinguim",
+  "block.tameablebeasts.crested_gecko_egg" : "Ovo de Lagartixa",
+  "block.tameablebeasts.argentavis_egg" : "Ovo de Argentavis",
+  "block.tameablebeasts.graptera_egg" : "Ovo de Ptegaranodonte",
+
+
+  "enchantment.tameablebeasts.swarm" : "Enxame",
+  "enchantment.tameablebeasts.sting" : "Ferroada",
+
+  "itemGroup.tameabletab" : "Feras Domáveis",
+
+  "item.tameablebeasts.racoon_spawn_egg" : "Ovo Gerador de Guaxinim",
+  "item.tameablebeasts.penguin_spawn_egg" : "Ovo Gerador de Pinguim",
+  "item.tameablebeasts.chikote_spawn_egg" : "Ovo Gerador de Dodô",
+  "item.tameablebeasts.beetle_spawn_egg" : "Ovo Gerador de Besouro Brilhante",
+  "item.tameablebeasts.quetzal_spawn_egg" : "Ovo Gerador de Quetzalcoatlo",
+  "item.tameablebeasts.giant_grasshopper_spawn_egg" : "Ovo Gerador de Gafanhoto",
+  "item.tameablebeasts.ground_beetle_spawn_egg" : "Ovo Gerador de Besouro",
+  "item.tameablebeasts.giant_roly_poly_spawn_egg" : "Ovo Gerador de Isópode",
+  "item.tameablebeasts.scarecrow_spawn_egg" : "Ovo Gerador de Espantalho",
+  "item.tameablebeasts.crested_gecko_spawn_egg" : "Ovo Gerador de Lagartixa",
+  "item.tameablebeasts.argentavis_spawn_egg" : "Ovo Gerador de Argentavis",
+  "item.tameablebeasts.graptera_spawn_egg" : "Ovo Gerador de Ptegaranodonte",
+
+  "item.tameablebeasts.frozen_fish" : "Peixe Congelado",
+  "item.tameablebeasts.icepop" : "Picolé",
+  "item.tameablebeasts.ice_helmet" : "Capacete de Gelo",
+  "item.tameablebeasts.ice_chestplate" : "Peitoral de Gelo",
+  "item.tameablebeasts.purple_allay" : "Allay Roxo",
+  "item.tameablebeasts.iron_big_hoe" : "Foice Grande",
+  "item.tameablebeasts.bird_bait_arrow" : "Flecha com Comida de Pássaro",
+  "item.tameablebeasts.ptera_meal_arrow" : "Flecha com Comida de Dinossauro",
+  "item.tameablebeasts.leaf" : "Folha",
+  "item.tameablebeasts.beetle_dust" : "Pó de Besouro",
+  "item.tameablebeasts.bug_sword" : "Espada de Inseto",
+  "item.tameablebeasts.metal_shield" : "Escudo de Ferro Bruto",
+  "item.tameablebeasts.grasshopper_leg" : "Perna de Gafanhoto",
+  "item.tameablebeasts.racoon_fur" : "Pelo de Guaxinim",
+  "item.tameablebeasts.roly_plaque" : "Chapa de Isópode",
+  "item.tameablebeasts.beetle_armor_piece" : "Peça de Armadura de Besouro",
+  "item.tameablebeasts.egg_rests" : "Ovo Podre",
+  "item.tameablebeasts.quetzal_meat" : "Carne de Quetzalcoatlo",
+  "item.tameablebeasts.cooked_quetzal_meat" : "Carne de Quetzalcoatlo Assada",
+  "item.tameablebeasts.big_bird_meat" : "Carne de Pássaro Crua",
+  "item.tameablebeasts.cooked_big_bird_meat" : "Carne de Pássaro Assada",
+  "item.tameablebeasts.big_bird_bait" : "Comida de Pássaro",
+  "item.tameablebeasts.pteranodon_meal" : "Comida de Dinossauro",
+  "item.tameablebeasts.bug_salad" : "Salada para Insetos",
+  "item.tameablebeasts.asphalt" : "Pedaço de Asfalto",
+
+  "item.tameablebeasts.beetle_gem" : "Gema de Besouro",
+  "item.tameablebeasts.bug_armor_helmet" : "Capacete de Gema de Besouro",
+  "item.tameablebeasts.bug_armor_chestplate" : "Peitoral de Gema de Besouro",
+  "item.tameablebeasts.bug_elytra" : "Peitoral de Gema de Besouro com Élitros",
+  "item.tameablebeasts.bug_armor_leggings" : "Calças de Gema de Besouro",
+  "item.tameablebeasts.bug_armor_boots" : "Botas de Gema de Besouro",
+  "item.tameablebeasts.beetle_shield" : "Escudo de Besouro",
+  "item.tameablebeasts.beetle_sword" : "Espada de Besouro",
+  "item.tameablebeasts.arthropod_upgrade_smithing_template" : "Molde de Ferraria de Artrópode",
+
+  "item.tameablebeasts.scarecrow_straw_hat" : "Chapéu de Palha",
+  "item.tameablebeasts.biker_helmet" : "Capacete de Isópode",
+  "item.tameablebeasts.flying_helmet" : "Capacete de Vôo",
+  "item.tameablebeasts.racoon_hat" : "Chapéu de Guaxinim",
+
+  "item.tameablebeasts.quetzal_stand" : "Assento de Quetzalcoatulo",
+
+  "item.tameablebeasts.frozen_fish.tooltip" : "Pinguins amam esses peixes.",
+  "item.tameablebeasts.icepop.tooltip" : "Pode ser um lanchinho ou uma arma mortal para um pinguim.",
+  "item.tameablebeasts.ice_helmet.tooltip" : "Isso não cabe em você, mas talvez caiba em algo menor.",
+  "item.tameablebeasts.purple_allay.tooltip" : "Esse Allay é muito tímido pra sair do seu inventário, talvez ele se sinta melhor em um disfarce.",
+  "item.tameablebeasts.iron_big_hoe.tooltip" : "Talvez isso possa ser usado por um espantalho",
+  "item.tameablebeasts.bird_bait_arrow.tooltip" : "Entrega projéteis para domar pássaros gigantes, cuidado para não matá-los.",
+  "item.tameablebeasts.ptera_meal_arrow.tooltip" : "Entrega projéteis para domar dinossauros, cuidado para não matá-los.",
+  "item.tameablebeasts.leaf.tooltip" : "Insetos amam isso.",
+  "item.tameablebeasts.beetle_dust.tooltip" : "Eu ouvi falar que isso tem propriedades mágicas.",
+  "item.tameablebeasts.bug_sword.tooltip" : "Contém o poder dos inséptos e é venenoso.",
+  "item.tameablebeasts.beetle_shield.tooltip" : "Contém o poder dos inséptos.",
+  "item.tameablebeasts.grasshopper_leg.tooltip" : "Não se preocupa, elas crescem de volta.",
+  "item.tameablebeasts.racoon_fur.tooltip" : "De alguma forma, isso é tão resistente quanto uma linha.",
+  "item.tameablebeasts.roly_plaque.tooltip" : "Uma chapa macia de quitina, parece confortável para sentar ou vestir.",
+  "item.tameablebeasts.egg_rests.tooltip" : "Não é assim que se cria um ovo, mas talvez você possa usar isso pra fazer comida de inseto.",
+  "item.tameablebeasts.big_bird_bait.tooltip" : "Comida de sementes para domar pássaros gigantes.",
+  "item.tameablebeasts.pteranodon_meal.tooltip" : "Comida antiga para domar dinossauros.",
+  "item.tameablebeasts.bug_salad.tooltip" : "Insetos gigantes amam isso.",
+  "item.tameablebeasts.asphalt.tooltip" : "Usado para construir estradas na terra, isópodes também conseguem rolar nisso.",
+
+  "item.tameablebeasts.scarecrow_straw_hat.tooltip" : "Vista isso ou use pra montar um espantalho para defender sua plantação.",
+  "item.tameablebeasts.biker_helmet.tooltip" : "Com isso, isópodes não precisam desacelerar para sua segurança.",
+  "item.tameablebeasts.flying_helmet.tooltip" : "Com isso, criaturas voadoras não precisam desacelerar para sua segurança.",
+
+  "item.tameablebeasts.ice_chestplate.tooltip" : "Coloque isso em pinguins para montar neles.",
+  "item.tameablebeasts.quetzal_stand.tooltip" : "Coloque isso em quetzals para permitir que mais pessoas montem neles.",
+
+  "item.tameablebeasts.scarecrow_block.tooltip" : "Isso manterá Dodôs longe, mas também parece confortável para um Allay.",
+  "item.tameablebeasts.racoon_fur_block.tooltip" : "Talvez você possa construir um Golem com isso.",
+
+  "item.tameablebeasts.quetzalcoatlus_egg.tooltip" : "Isso vai chocar em um Quetzal, se você souber cuidar dele.",
+  "item.tameablebeasts.chikote_egg.tooltip" : "Isso vai chocar em um Dodô, se você souber cuidar dele.",
+  "item.tameablebeasts.roly_poly_egg.tooltip" : "Isso vai chocar em um Isópode, se você souber cuidar dele.",
+  "item.tameablebeasts.beetle_egg.tooltip" : "Isso vai chocar em um Besouro Brilhante, se você souber cuidar dele.",
+  "item.tameablebeasts.ground_beetle_egg.tooltip" : "Isso vai chocar em um Besouro, se você souber cuidar dele.",
+  "item.tameablebeasts.grasshopper_egg.tooltip" : "Isso vai chocar em um Gafanhoto, se você souber cuidar dele.",
+  "item.tameablebeasts.penguin_egg.tooltip" : "Isso vai chocar em um Pinguim, se você souber cuidar dele.",
+  "item.tameablebeasts.crested_gecko_egg.tooltip" : "Isso vai chocar em um Lagarto, se você souber cuidar dele.",
+  "item.tameablebeasts.argentavis_egg.tooltip" : "Isso vai chocar em um Argentavis, se você souber cuidar dele.",
+  "item.tameablebeasts.graptera_egg.tooltip" : "Isso vai chocar em um Ptegaranodonte, se você souber cuidar dele.",
+
+  "advancements.tameablebeasts.root" : "Feras Domáveis",
+  "advancements.tameablebeasts.root.description" : "Obrigado por baixar o mod das Feras Domáveis! Agora vá domar as feras!",
+
+  "advancements.tameablebeasts.purple_allay" : "Allay Diferenciado",
+  "advancements.tameablebeasts.purple_allay.description" : "Encontre o tímido Allay Roxo, um item raro dos Illagers que vai se esconder no seu inventário.",
+
+  "advancements.tameablebeasts.bug_salad" : "Isso é \"Para Insetos\", e não \"Feito de\" Insetos",
+  "advancements.tameablebeasts.bug_salad.description" : "Crie uma Salada para Insetos, um prato exótico para insetos gigantes.",
+
+  "advancements.tameablebeasts.scarecrow_allay" : "Festa à Fantasia",
+  "advancements.tameablebeasts.scarecrow_allay.description" : "Um Espantalho parece o traje ideal para Allays Roxos andarem confiantemente. Quando ele entrar no Espantalho, interaja nele para domá-lo!",
+
+  "advancements.tameablebeasts.racoon" : "Ladrão de Lanchinho",
+  "advancements.tameablebeasts.racoon.description" : "Ouvi dizer que Guaxinims gostam de melancia mais do qu qualquer outra coisa.",
+
+  "advancements.tameablebeasts.penguin" : "Taca a Mãe pra Ver se Quica!",
+  "advancements.tameablebeasts.penguin.description" : "Todos sabem que pinguins adoram comer peixes congelados e picolés para bater nos outros, né?",
+
+  "advancements.tameablebeasts.frozen_fish" : "Peixe Numa Fria",
+  "advancements.tameablebeasts.frozen_fish.description" : "Coloque um peixe em gelo pra criar algo que provavelmente não é comestível.",
+
+  "advancements.tameablebeasts.roly_poly" : "Bolinha",
+  "advancements.tameablebeasts.roly_poly.description" : "Dome um daqueles tatuzinhos de jardim, também conhecidos como Isópodes.",
+
+  "advancements.tameablebeasts.grasshopper" : "Nuvem de Gafanhotos",
+  "advancements.tameablebeasts.grasshopper.description" : "Dê uma salada para um Gafanhoto para domá-lo.",
+
+  "advancements.tameablebeasts.egg_rests" : "Omelete Podre",
+  "advancements.tameablebeasts.egg_rests.description" : "Obtenha Ovos Podres de ovos que você largou ou achou em ninhos.",
+
+  "advancements.tameablebeasts.brush_a_beast" : "Banho e Tosa",
+  "advancements.tameablebeasts.brush_a_beast.description" : "Feras Alimentadas tem mais chance de te dar alguma coisa quando esfregadas com um pincel.",
+
+  "advancements.tameablebeasts.crested_gecko" : "Dono de Terrário",
+  "advancements.tameablebeasts.crested_gecko.description" : "Dome um Lagarto alimentando ele com partes de artrópodes.",
+
+  "advancements.tameablebeasts.ground_beetle" : "Mano Armadurado",
+  "advancements.tameablebeasts.ground_beetle.description" : "Besouros gostam muito de itens de mel, então você pode domá-los com esses itens.",
+
+  "advancements.tameablebeasts.shiny_beetle" : "Mano Voador",
+  "advancements.tameablebeasts.shiny_beetle.description" : "Besouros gostam muito de itens de mel, então você pode domá-los com esses itens.",
+
+  "advancements.tameablebeasts.pteranodon_meal" : "Chamando a Atenção",
+  "advancements.tameablebeasts.pteranodon_meal.description" : "Combine Peixes e Carnes de Aves Distintas para criar iscas de pterossauros.",
+
+  "advancements.tameablebeasts.ptera_meal_arrow" : "Dardo de Carne",
+  "advancements.tameablebeasts.ptera_meal_arrow.description" : "Coloque Comida de Dinossauro em flechas para domar pterossauros à distância sem restrição de vida.",
+
+  "advancements.tameablebeasts.big_bird_bait" : "Catando Milho",
+  "advancements.tameablebeasts.big_bird_bait.description" : "Combine Pepitas de Ferro, Sementes e Carnes Distintas para criar iscas de pássaros gigantes.",
+
+  "advancements.tameablebeasts.bird_bait_arrow" : "Dardo de Sementes",
+  "advancements.tameablebeasts.bird_bait_arrow.description" : "Coloque Comida de Pássaro em flechas para domar pássaros gigantes à distância sem restrição de vida.",
+
+  "advancements.tameablebeasts.quetzalcoatlus" : "É uma Nuvem?",
+  "advancements.tameablebeasts.quetzalcoatlus.description" : "Encontre o enorme Quetzalcoatlo e dome ele com Comida de Dinossauro quando estiver com menos de 10 de vida.",
+
+  "advancements.tameablebeasts.grapteranodon" : "Assim como em Ark",
+  "advancements.tameablebeasts.grapteranodon.description" : "Comida de Dinossauro com menos de 10 de Vida é o suficiente para domar o Ptegaraodonte, que pode pegar outras criaturas.",
+
+  "advancements.tameablebeasts.argentavis" : "Homem Pássaro!",
+  "advancements.tameablebeasts.argentavis.description" : "O ágil Argentavis pode ser domado com Comida de Pássaro quando estiver com menos de 10 de vida.",
+
+  "advancements.tameablebeasts.chikote" : "Não é um Chocobo",
+  "advancements.tameablebeasts.chikote.description" : "Essas galinhas enormes chamadas Dodôs não resistem a Comida de Pássaro ou Batatas.",
+
+  "advancements.tameablebeasts.metal_beetle" : "Besouro Cromado",
+  "advancements.tameablebeasts.metal_beetle.description" : "Alimente um Besouro com Ferro Bruto para ele absorver suas propriedades.",
+
+  "advancements.tameablebeasts.fur_golem" : "Salvador da Páscoa",
+  "advancements.tameablebeasts.fur_golem.description" : "Construa um Golem de Pêlo com uma abóbora e Blocos de Pelo, que manterá os ovos de seus animais aquecidos.",
+
+  "advancements.tameablebeasts.ice_armor" : "Soltem o Defensor!",
+  "advancements.tameablebeasts.ice_armor.description" : "Equipe um Pinguim com uma Armadura de Gelo completa e dois Picolés (mas não solte um Defensor em cima dele).",
+
+  "advancements.tameablebeasts.quetzal_stand" : "Transporte Público",
+  "advancements.tameablebeasts.quetzal_stand.description" : "Coloque um Assento de Quetzal em um Quetzalcoatlo para você voar com mais 3 amigos!.",
+
+  "advancements.tameablebeasts.big_iron_hoe" : "Jardinagem Violenta",
+  "advancements.tameablebeasts.big_iron_hoe.description" : "Dê uma Foice Grande para o seu Allay Espantalho para que ele possa se defender melhor.",
+
+  "advancements.tameablebeasts.flying_helmet" : "À Prova de Insetos",
+  "advancements.tameablebeasts.flying_helmet.description" : "Coloque um Capacete de Vôo para proteger seus olhos e Quetzals não limitarem sua velocidade.",
+
+  "advancements.tameablebeasts.biker_helmet" : "Proteção Primeiro",
+  "advancements.tameablebeasts.biker_helmet.description" : "Isópodes irão mais rápido se se souberem que você tem um capacete de Isópode.",
+
+  "advancements.tameablebeasts.asphalt" : "Pista de Racha",
+  "advancements.tameablebeasts.asphalt.description" : "Coloque asfalto na terra para que assim, Isópodes possam ter melhor aderência e, portanto, mais velocidade.",
+
+  "advancements.tameablebeasts.gem_beetle" : "Quimera de Cristal",
+  "advancements.tameablebeasts.gem_beetle.description" : "Combine diferentes cristais e pedaços de insetos para criar a Gema de Besouro, um material de força semelhante ao de Netherita.",
+
+  "advancements.tameablebeasts.bug_sword" : "O Fim da Picada",
+  "advancements.tameablebeasts.bug_sword.description" : "Crie uma Espada de Insetos, que tem potencial para envenenar e invocar insetos.",
+
+  "advancements.tameablebeasts.beetle_elytra" : "Peitoral com Asas",
+  "advancements.tameablebeasts.beetle_elytra.description" : "Junte seu Peitoral de Gema de Besouro com um par de Élitros.",
+
+  "advancements.tameablebeasts.beetle_armor" : "Rivalizando Netherita",
+  "advancements.tameablebeasts.beetle_armor.description" : "Melhore seu conjunto de Armadura de Diamante para um conjunto completo de Armadura de Gema de Besouro.",
+
+  "enchantment.tameablebeasts.swarm.desc" : "Invoca Besouros Ajudantes para auxiliá-lo tanto na defesa quanto no ataque, dependendo do tipo de item encantado.",
+  "enchantment.tameablebeasts.sting.desc" : "Fornece propriedades venenosas à lâmina da arma."
+}

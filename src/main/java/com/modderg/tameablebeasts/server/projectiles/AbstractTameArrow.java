@@ -1,7 +1,6 @@
 package com.modderg.tameablebeasts.server.projectiles;
 
 import com.modderg.tameablebeasts.server.entity.abstracts.TBAnimal;
-import net.minecraft.client.multiplayer.ClientLevel;
 import net.minecraft.core.particles.ItemParticleOption;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.world.entity.Entity;
@@ -44,8 +43,8 @@ public abstract class AbstractTameArrow extends AbstractArrow {
 
     public void tick() {
         super.tick();
-        if (this.level() instanceof ClientLevel level && !this.inGround)
-            level.addParticle(new ItemParticleOption(ParticleTypes.ITEM, new ItemStack(this.particle)), this.getX(), this.getY(), this.getZ(), 0.0D, 0.0D, 0.0D);
+        if (this.level().isClientSide && !this.inGround)
+            level().addParticle(new ItemParticleOption(ParticleTypes.ITEM, new ItemStack(this.particle)), this.getX(), this.getY(), this.getZ(), 0.0D, 0.0D, 0.0D);
     }
 
     protected abstract boolean canTame(Entity entity);

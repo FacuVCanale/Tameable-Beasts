@@ -1,22 +1,15 @@
 package com.modderg.tameablebeasts.server.entity.abstracts;
 
+import com.modderg.tameablebeasts.TameableBeasts;
 import net.minecraft.client.KeyMapping;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.player.LocalPlayer;
 import net.minecraft.network.chat.Component;
-import net.minecraft.network.syncher.EntityDataAccessor;
-import net.minecraft.network.syncher.EntityDataSerializers;
-import net.minecraft.network.syncher.SynchedEntityData;
 import net.minecraft.world.effect.MobEffect;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.LivingEntity;
-import net.minecraft.world.entity.item.ItemEntity;
 import net.minecraft.world.entity.player.Player;
-import net.minecraft.world.item.Item;
-import net.minecraft.world.item.ItemStack;
-import net.minecraft.world.item.Items;
-import net.minecraft.world.level.ItemLike;
 import net.minecraft.world.level.Level;
 
 public interface TBRideable {
@@ -59,7 +52,8 @@ public interface TBRideable {
     }
 
     default String getRidingMessage(){
-        return "Press " + getShiftKeyName() + " to Dismount";
+//        return "Press " + getShiftKeyName() + " to Dismount";
+        return String.format(Component.translatable("gui." + TameableBeasts.MOD_ID + ".default.riding_message").getString(), getShiftKeyName());
     }
 
     default float applyPotionEffectsToSpeed(double speed) {
@@ -78,11 +72,11 @@ public interface TBRideable {
         return (float) baseSpeed;
     }
 
-     boolean hasEffect(MobEffect p_21024_);
-     MobEffectInstance getEffect(MobEffect p_21125_);
-     LivingEntity getControllingPassenger();
-     Level level();
-     double getX();
-     double getY();
-     double getZ();
+    boolean hasEffect(MobEffect p_21024_);
+    MobEffectInstance getEffect(MobEffect p_21125_);
+    LivingEntity getControllingPassenger();
+    Level level();
+    double getX();
+    double getY();
+    double getZ();
 }
