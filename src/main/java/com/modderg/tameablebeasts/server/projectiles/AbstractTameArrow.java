@@ -12,6 +12,9 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.phys.EntityHitResult;
+import net.minecraftforge.api.distmarker.Dist;
+import net.minecraftforge.api.distmarker.OnlyIn;
+import net.minecraftforge.fml.DistExecutor;
 import org.jetbrains.annotations.NotNull;
 
 public abstract class AbstractTameArrow extends AbstractArrow {
@@ -43,8 +46,20 @@ public abstract class AbstractTameArrow extends AbstractArrow {
 
     public void tick() {
         super.tick();
-        if (this.level().isClientSide && !this.inGround)
-            level().addParticle(new ItemParticleOption(ParticleTypes.ITEM, new ItemStack(this.particle)), this.getX(), this.getY(), this.getZ(), 0.0D, 0.0D, 0.0D);
+        if (!this.inGround) {
+            DistExecutor.unsafeRunWhenOn(Dist.CLIENT, () -> this::spawnParticlesClient);
+        }
+    }
+
+    @OnlyIn(Dist.CLIENT)
+    private void spawnParticlesClient() {
+        if (this.particle == null) return;
+
+        level().addParticle(
+            new ItemParticleOption(ParticleTypes.ITEM, new ItemStack(this.particle)),
+            getX(), getY(), getZ(),
+            0.0D, 0.0D, 0.0D
+        );
     }
 
     protected abstract boolean canTame(Entity entity);
